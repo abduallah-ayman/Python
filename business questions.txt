@@ -1,0 +1,68 @@
+Business Questions in Credit Card Customer Churn
+
+
+1. How many customers are churning, and what is the churn rate?
+Why: The first thing businesses need is a baseline — how big is the attrition problem? If 20% of customers leave, it’s serious. If only 2% leave, maybe it’s manageable.
+Use: Helps management measure performance against industry benchmarks.
+
+
+
+2. Which customer segments are most likely to churn?
+Segments by age, gender, marital status, education, income, card type.
+Why: Customers are not equal. Some groups may be more loyal (e.g., high-income, long-tenure customers) while others churn more.
+Use: Marketing can target high-risk groups with promotions or loyalty programs.
+
+
+
+3. Does inactivity lead to churn?
+Looking at Months_Inactive_12_mon and Contacts_Count_12_mon.
+Why: A customer who hasn’t used the card for months is at high churn risk. The bank wants to know how inactivity translates into leaving.
+Use: Design re-engagement campaigns (emails, offers) before it’s too late.
+
+
+
+4. How does spending behavior affect churn?
+Look at Total_Trans_Amt, Total_Trans_Ct, Total_Amt_Chng_Q4_Q1, Total_Ct_Chng_Q4_Q1.
+Why: Loyal customers usually have stable or growing spending. A sharp decline in transactions might signal dissatisfaction.
+Use: Detect early warning signs of churn → intervene before they close the account.
+
+
+
+5. What role does credit utilization play in churn?
+Avg_Utilization_Ratio and Total_Revolving_Bal.
+Why: Customers who max out their cards might be financially stressed (risk of default), while those with zero utilization might be disengaged.
+Use: Helps balance credit risk management and customer retention strategies.
+
+
+
+6. Does having multiple relationships with the bank reduce churn?
+Total_Relationship_Count.
+Why: If a customer has a loan, savings account, and credit card, they’re less likely to leave.
+Use: Promote “bundle products” → cross-selling makes customers stickier.
+
+
+
+7. Which card categories (Blue, Silver, Gold, Platinum) have the highest churn?
+Why: Lower-tier customers (Blue) may churn more, while premium customers (Gold/Platinum) may be more profitable but also more demanding.
+Use: Guide product development & targeted retention offers (e.g., upgrade Blue → Silver).
+
+
+
+8. Does customer contact with the bank help or hurt retention?
+Contacts_Count_12_mon.
+Why: If too many contacts are needed, it may indicate problems → frustrated customers churn. But no contact at all may mean disengagement.
+Use: Improve customer service efficiency and proactive engagement.
+
+
+
+9. What is the financial impact of churn?
+Combine churn rate with transaction amounts, credit limits, utilization.
+Why: Not all customers are equally valuable. Losing a high-value customer (big spender) hurts more than losing a low-activity customer.
+Use: Focus retention budgets on the most profitable customers.
+
+
+
+10. Can we predict churn early and intervene?
+Using Naive_Bayes_Classifier columns + our analysis.
+Why: Prevention is better than cure. Banks want to know who is likely to churn in the next quarter.
+Use: Build churn prediction models → send retention offers to at-risk customers.
